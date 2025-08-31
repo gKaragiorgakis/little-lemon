@@ -1,0 +1,82 @@
+.home {
+  font-family: 'Karla', sans-serif;
+  color: #333;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #495E57;
+  color: white;
+  padding: 2rem;
+}
+
+.hero-text h1 {
+  font-family: 'Markazi Text', serif;
+  font-size: 3rem;
+  margin: 0;
+  color: #F4CE14;
+}
+
+.hero-text h2 {
+  font-family: 'Markazi Text', serif;
+  margin: 0;
+}
+
+.hero-text p {
+  max-width: 300px;
+}
+
+.reserve-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #F4CE14;
+  color: #333;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-image img {
+  max-width: 300px;
+  border-radius: 16px;
+}
+
+.highlights {
+  padding: 2rem;
+}
+
+.highlights-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-btn {
+  background: #F4CE14;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.cards {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: #eee;
+  border-radius: 16px;
+  padding: 1rem;
+  flex: 1;
+  text-align: center;
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 16px;
+}
